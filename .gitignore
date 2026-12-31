@@ -1,0 +1,22 @@
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors & IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temp & logs
+*.log
+*.tmp
+*.bak
+
+# Node / Python (if added later for tooling)
+node_modules/
+__pycache__/
+*.pyc
+.env
+.env.local
